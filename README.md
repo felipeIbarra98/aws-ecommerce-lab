@@ -82,4 +82,6 @@ El informe conserva el proceso, las configuraciones y las pruebas realizadas. La
 **Adrián Felipe Ibarra López**  
 Ingeniero electrónico orientado a Cloud, DevOps y seguridad de infraestructura.
 
-[Perfil de GitHub](https://github.com/felipelbarra98)
+- [GitHub](https://github.com/felipeIbarra98)
+- [LinkedIn](https://www.linkedin.com/in/adrian-felipe-ibarra-lopez)
+- [Insignias verificadas en Credly](https://www.credly.com/users/adrian-felipe-ibarra-lopez)
